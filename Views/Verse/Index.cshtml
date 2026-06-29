@@ -1,0 +1,69 @@
+﻿@model BibleVerse.Models.VerseViewModel
+
+@{
+    ViewData["Title"] = "Bible Search";
+}
+
+<h2>Bible Verse Search</h2>
+<hr />
+
+<a asp-action="Reference">Search by Reference instead</a>
+
+<!-- Keyword Search -->
+<div class="card p-3 mb-4 mt-3">
+    <h4>Search by Keyword</h4>
+    <form asp-action="SearchByKeyword" method="post">
+        <div class="form-group">
+            <label asp-for="SearchTerm">Search Term</label>
+            <input asp-for="SearchTerm" class="form-control" placeholder="Enter keyword or phrase" />
+        </div>
+        <div class="form-group mt-2">
+            <input asp-for="OldTestament" type="checkbox" /> Old Testament
+            <input asp-for="NewTestament" type="checkbox" /> New Testament
+        </div>
+        <button type="submit" class="btn btn-primary mt-2">Search</button>
+    </form>
+</div>
+
+
+<!-- Results -->
+@if (Model.Results != null && Model.Results.Any())
+{
+    <h4>Results (@Model.Results.Count verses found)</h4>
+    <ul class="list-group">
+        @foreach (var verse in Model.Results)
+        {
+            <li class="list-group-item">
+                <a asp-action="Details" asp-route-id="@verse.Id">
+                    <strong>@verse.Reference</strong>
+                </a>
+                <p>@verse.Text</p>
+            </li>
+        }
+    </ul>
+}
+
+@section Scripts {
+    <script>
+        $(document).ready(function() {
+            $('#bookDropdown').change(function () {
+                var bookId = $('option:selected', this).val();
+                alert('Book selected: ' + bookId);
+                if (bookId) {
+                    $.ajax({
+                        url: '/Verse/GetChapters',
+                        data: { bookId: bookId },
+                        success: function (chapters) {
+                            var dropdown = $('#chapterDropdown');
+                            dropdown.empty();
+                            dropdown.append('<option value="">-- Select a Chapter --</option>');
+                            $.each(chapters, function (i, chapter) {
+                                dropdown.append('<option value="' + chapter + '">' + chapter + '</option>');
+                            });
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+}

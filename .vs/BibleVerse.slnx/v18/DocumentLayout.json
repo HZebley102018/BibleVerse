@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|c:\\users\\harleeschool\\source\\repos\\bibleverse\\services\\versedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|solutionrelative:services\\versedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|c:\\users\\harleeschool\\source\\repos\\bibleverse\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|c:\\users\\harleeschool\\source\\repos\\bibleverse\\filters\\sessioncheckfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|solutionrelative:filters\\sessioncheckfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|c:\\users\\harleeschool\\source\\repos\\bibleverse\\controllers\\versecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|solutionrelative:controllers\\versecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|c:\\users\\harleeschool\\source\\repos\\bibleverse\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B8139-58A9-3C79-87B2-1F186B270559}|BibleVerse.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VerseDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\Services\\VerseDAO.cs",
+              "RelativeDocumentMoniker": "Services\\VerseDAO.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\Services\\VerseDAO.cs",
+              "RelativeToolTip": "Services\\VerseDAO.cs",
+              "ViewState": "AgIAAAIAAAAwMzMzMzMlwBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T04:21:33.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-29T04:14:12.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SessionCheckFilter.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\Filters\\SessionCheckFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\SessionCheckFilter.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\Filters\\SessionCheckFilter.cs",
+              "RelativeToolTip": "Filters\\SessionCheckFilter.cs",
+              "ViewState": "AgIAAAkAAAAAZmZmZiYwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T03:14:53.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAABUAAABgOzMzMzMvwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T02:56:19.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VerseController.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\Controllers\\VerseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VerseController.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\BibleVerse\\Controllers\\VerseController.cs",
+              "RelativeToolTip": "Controllers\\VerseController.cs",
+              "ViewState": "AgIAAJMAAAAATDMzMzMBwGoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T02:56:08.391Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

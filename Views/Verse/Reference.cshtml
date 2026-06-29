@@ -1,0 +1,82 @@
+﻿@model BibleVerse.Models.VerseViewModel
+
+@{
+    ViewData["Title"] = "Bible Search";
+}
+
+<h2>Bible Verse Search</h2>
+<hr />
+
+<a asp-action="Index">Search by Keyword instead</a>
+
+<div class="card p-3 mb-4 mt-3">
+    <h4>Search by Reference</h4>
+    <form asp-action="SearchByReference" method="post">
+        <div class="form-group">
+            <label asp-for="SelectedBookId">Book</label>
+            <select name="SelectedBookId" class="form-control" id="bookDropdown">
+                <option value="0">-- Select a Book --</option>
+                @foreach (var book in Model.Books)
+                {
+                    <option value="@book.Id">@book.Name</option>
+                }
+            </select>
+        </div>
+        <div class="form-group">
+            <label asp-for="SelectedChapter">Chapter</label>
+            <select name="SelectedChapter" class="form-control" id="chapterDropdown">
+                <option value="0">-- Select a Chapter --</option>
+                @foreach (var chapter in Model.Chapters)
+                {
+                    <option value="@chapter">@chapter</option>
+                }
+            </select>
+        </div>
+        <div class="form-group">
+            <label asp-for="SelectedVerse">Verse</label>
+            <input asp-for="SelectedVerse" class="form-control" type="number" min="1" />
+        </div>
+        <button type="submit" class="btn btn-primary mt-2">Look Up</button>
+    </form>
+</div>
+
+<!-- Results -->
+@if (Model.Results != null && Model.Results.Any())
+{
+    <h4>Results</h4>
+    <ul class="list-group">
+        @foreach (var verse in Model.Results)
+        {
+            <li class="list-group-item">
+                <a asp-action="Details" asp-route-id="@verse.Id">
+                    <strong>@verse.Reference</strong>
+                </a>
+                <p>@verse.Text</p>
+            </li>
+        }
+    </ul>
+}
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $('#bookDropdown').change(function () {
+                var bookId = $(this).val();
+                if (bookId && bookId != "0") {
+                    $.ajax({
+                        url: '/Verse/GetChapters',
+                        data: { bookId: bookId },
+                        success: function (chapters) {
+                            var dropdown = $('#chapterDropdown');
+                            dropdown.empty();
+                            dropdown.append('<option value="0">-- Select a Chapter --</option>');
+                            $.each(chapters, function (i, chapter) {
+                                dropdown.append('<option value="' + chapter + '">' + chapter + '</option>');
+                            });
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+}

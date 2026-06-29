@@ -1,0 +1,21 @@
+﻿@model BibleVerse.Models.UserModel
+
+@{
+    string? user = Context.Session.GetString("User");
+
+    var userString = ServiceStack.Text.JsonSerializer.SerializeToString(user);
+    if (string.IsNullOrEmpty(user))
+    {
+        <p>You are not logged in</p>
+    }
+    else
+    {
+        <p>You are logged in as @userString</p>
+
+        <!-- print formatted json -->
+        <pre>@user</pre>
+    }
+}
+
+<h1> Members Only</h1>
+<p>This is where members will be able to access verses in order to search, comment and save. </p>
